@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Mawou Construction Inspection | Maryland</title>
+  <meta name="description" content="Mawou is a Maryland-based DBE/MBE/SBE certified construction inspection firm. Learn about our mission, values, and the technology that sets us apart." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <style>
+    .value-card {
+      background: var(--white);
+      border: 1px solid var(--light-gray);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      text-align: center;
+      transition: all var(--transition);
+    }
+    .value-card:hover {
+      border-color: var(--gold);
+      box-shadow: var(--shadow);
+      transform: translateY(-4px);
+    }
+    .value-card__icon {
+      font-size: 2.5rem;
+      margin-bottom: 16px;
+    }
+    .value-card h3 { margin-bottom: 10px; color: var(--navy); }
+    .value-card p  { font-size: 0.9rem; }
+
+    .mission-block {
+      background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 100%);
+      border-radius: var(--radius-lg);
+      padding: 56px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .mission-block::before {
+      content: '';
+      position: absolute;
+      top: -80px; right: -80px;
+      width: 300px; height: 300px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(245,184,0,0.1) 0%, transparent 70%);
+    }
+    .mission-block blockquote {
+      font-size: clamp(1.2rem, 3vw, 1.6rem);
+      font-weight: 600;
+      color: var(--white);
+      line-height: 1.5;
+      max-width: 740px;
+      margin: 0 auto 24px;
+      position: relative;
+      z-index: 1;
+    }
+    .mission-block blockquote::before {
+      content: '"';
+      font-size: 6rem;
+      color: var(--gold);
+      opacity: 0.3;
+      line-height: 0;
+      vertical-align: -2.5rem;
+      margin-right: 8px;
+    }
+    .mission-block cite {
+      color: rgba(255,255,255,0.55);
+      font-size: 0.88rem;
+      font-style: normal;
+      position: relative;
+      z-index: 1;
+    }
+
+    .timeline { position: relative; padding-left: 36px; }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 10px; top: 8px; bottom: 0;
+      width: 2px;
+      background: var(--light-gray);
+    }
+    .timeline-item { position: relative; margin-bottom: 36px; }
+    .timeline-item::before {
+      content: '';
+      position: absolute;
+      left: -30px; top: 6px;
+      width: 12px; height: 12px;
+      border-radius: 50%;
+      background: var(--gold);
+      border: 2px solid var(--white);
+      box-shadow: 0 0 0 2px var(--gold);
+    }
+    .timeline-item h4 { color: var(--navy); margin-bottom: 6px; }
+    .timeline-item p  { font-size: 0.9rem; }
+    .timeline-year {
+      display: inline-block;
+      background: var(--navy);
+      color: var(--gold);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <!-- <div class="navbar__logo-icon">M</div> -->
+        <img class="" src="images/logo.png" />
+        Mawou
+      </a>
+      <div class="navbar__nav" id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <a href="contact.html" class="btn btn--primary navbar__cta">Get a Quote</a>
+      <div class="navbar__hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ PAGE HERO ══ -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>About</div>
+      <span class="section-label section-label--light">Our Story</span>
+      <h1>About Mawou</h1>
+      <p>A Maryland-based construction inspection startup built on the belief that technology can make inspections faster, more accurate, and more affordable for everyone.</p>
+    </div>
+  </section>
+
+  <!-- ══ MISSION ══ -->
+  <section class="section">
+    <div class="container">
+      <div class="mission-block">
+        <blockquote>
+          Our goal is to provide high-quality construction inspection services at lower costs — by using technology to minimize overhead and deliver more value to every client.
+        </blockquote>
+        <cite>— The Mawou Team</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ WHO WE ARE ══ -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="grid-2">
+        <div>
+          <span class="section-label">Who We Are</span>
+          <h2>Maryland's Tech-Driven Inspection Firm</h2>
+          <p style="margin: 16px 0;">Mawou is a construction inspection startup headquartered in Maryland, serving residential homeowners, commercial property owners, general contractors, and government agencies across the region.</p>
+          <p style="margin-bottom: 24px;">We were founded on a simple but powerful idea: traditional inspection firms carry enormous overhead — and that cost gets passed on to clients. By embracing technology — digital reporting tools, and streamlined workflows — Mawou delivers the same expert-level results at a fraction of the cost.</p>
+          <p style="margin-bottom: 32px;">As a certified DBE, MBE, and SBE firm registered on SAM.GOV, we're also uniquely positioned to serve government agencies and take on public-sector contracts with the same quality and efficiency we bring to every engagement.</p>
+          <a href="contact.html" class="btn btn--primary">Work With Us</a>
+        </div>
+        <div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="timeline-year">Founded</span>
+              <h4>Mawou is Established in Maryland</h4>
+              <p>Launched with a mission to modernize construction inspection through technology, making quality inspections accessible and affordable.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-year">Certification</span>
+              <h4>Maryland DBE / MBE / SBE Certified</h4>
+              <p>Awarded Disadvantaged, Minority, and Small Business Enterprise certification by the State of Maryland (Cert #22-592), opening doors to government and diversity-driven contracts.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-year">Federal</span>
+              <h4>SAM.GOV Registration Complete</h4>
+              <p>Registered in the federal System for Award Management (SAM.GOV) with CAGE Code 9ZWL8, qualifying Mawou to bid on and perform federal government contracts.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-year">Today</span>
+              <h4>Growing Across Maryland</h4>
+              <p>Serving homebuyers, commercial owners, developers, and contractors with technology-driven inspection and project management services.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ VALUES ══ -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">Our Values</span>
+        <h2 class="section-title">What Drives Everything We Do</h2>
+        <p class="section-sub">Our values aren't wall decor. They shape every inspection, every report, and every client interaction.</p>
+      </div>
+      <div class="grid-3">
+        <div class="value-card">
+          <div class="value-card__icon">🎯</div>
+          <h3>Precision</h3>
+          <p>We don't cut corners. Every inspection is thorough, documented, and delivered with the accuracy your project demands.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-card__icon">💡</div>
+          <h3>Innovation</h3>
+          <p>We constantly evaluate new tools and technologies that make inspections faster, more accurate, and more cost-effective.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-card__icon">🤝</div>
+          <h3>Integrity</h3>
+          <p>Our reports tell the truth — even when it's not what clients hoped to hear. Honest findings protect everyone in the long run.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-card__icon">💰</div>
+          <h3>Affordability</h3>
+          <p>Quality inspection shouldn't be a luxury. Technology lets us deliver expert-level results at prices that work for every budget.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-card__icon">⚡</div>
+          <h3>Responsiveness</h3>
+          <p>We know construction projects run on tight timelines. We prioritize fast scheduling, fast reporting, and fast communication.</p>
+        </div>
+        <div class="value-card">
+          <div class="value-card__icon">🌍</div>
+          <h3>Community</h3>
+          <p>As a Maryland DBE/MBE firm, we're committed to supporting and strengthening the communities and clients we serve.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CERTIFICATIONS ══ -->
+  <section class="section section--dark">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label section-label--light">Credentials</span>
+        <h2 class="section-title text-white">Our Certifications & Registrations</h2>
+        <p class="section-sub text-white" style="opacity:0.65">Mawou's certifications aren't just badges — they open doors to government contracts, diversity-driven opportunities, and preferred vendor relationships.</p>
+      </div>
+      <div class="cert-grid">
+        <div class="cert-card">
+          <div class="cert-card__badge">🏅</div>
+          <div>
+            <h3>Disadvantaged Business Enterprise (DBE)</h3>
+            <p>Maryland DBE certification qualifies Mawou for federally-funded transportation and infrastructure contracts requiring DBE participation goals.</p>
+            <span class="cert-card__num">CERT # 22-592</span>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-card__badge">🌟</div>
+          <div>
+            <h3>Minority Business Enterprise (MBE)</h3>
+            <p>State of Maryland MBE certification enables Mawou to participate in state procurement contracts with MBE utilization requirements.</p>
+            <span class="cert-card__num">CERT # 22-592</span>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-card__badge">🏢</div>
+          <div>
+            <h3>Small Business Enterprise (SBE)</h3>
+            <p>Maryland SBE designation recognizes Mawou as a qualified small business, supporting access to set-aside contracts and procurement preferences.</p>
+            <span class="cert-card__num">CERT # 22-592</span>
+          </div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-card__badge">🇺🇸</div>
+          <div>
+            <h3>SAM.GOV Federal Registration</h3>
+            <p>Active registration in the System for Award Management makes Mawou eligible for federal government contracts, grants, and procurement opportunities nationwide.</p>
+            <span class="cert-card__num">CAGE CODE: 9ZWL8</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CTA ══ -->
+  <section class="cta-banner">
+    <div class="container" style="position:relative;z-index:1;">
+      <span class="section-label section-label--light">Let's Connect</span>
+      <h2>Let's Work Together</h2>
+      <p>Whether you're a developer, contractor, homeowner, or government agency — Mawou has the expertise and credentials to serve your inspection needs.</p>
+      <div class="cta-banner__actions">
+        <a href="contact.html" class="btn btn--primary btn--lg">Get a Free Quote</a>
+        <a href="services.html" class="btn btn--outline btn--lg">View Our Services</a>
+      </div>
+      <div class="cta-contact">
+        <div class="cta-contact-item">📞 <a href="tel:+14107560070">+1 (410) 756-0070</a></div>
+        <div class="cta-contact-item">✉️ <a href="mailto:contact@mawou.com">contact@mawou.com</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-logo">
+            <!-- <div class="footer__brand-logo-icon">M</div> -->
+            <img src="images/logo.png"/>
+            <span>Mawou</span>
+          </div>
+          <p>Your trusted partner for technology-driven construction inspection. Serving residential, commercial, and government clients across Maryland.</p>
+          <div class="footer__cert-badges">
+            <span class="footer__cert-badge">DBE #22-592</span>
+            <span class="footer__cert-badge">MBE Certified</span>
+            <span class="footer__cert-badge">SBE Certified</span>
+            <span class="footer__cert-badge">CAGE 9ZWL8</span>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <div class="footer__links">
+            <a href="services.html">Construction Inspections</a>
+            <a href="services.html">Commercial Inspections</a>
+            <a href="services.html">Residential Inspections</a>
+            <a href="services.html">Project Management</a>
+            <a href="services.html">Government Projects</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <div class="footer__links">
+            <a href="about.html">About Mawou</a>
+            <a href="about.html">Our Certifications</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="contact.html">Get a Quote</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <div class="footer__contact-item">📞 <a href="tel:+14107560070">+1 (410) 756-0070</a></div>
+          <div class="footer__contact-item">✉️ <a href="mailto:contact@mawou.com">contact@mawou.com</a></div>
+          <div class="footer__contact-item">📍 <span>Maryland, USA</span></div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 Mawou. All rights reserved. · <a href="privacy.html">Privacy Policy</a></p>
+        <p>Maryland DBE/MBE/SBE Cert #22-592 · SAM.GOV CAGE 9ZWL8</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
+    });
+    function toggleMenu() {
+      document.getElementById('navMenu').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

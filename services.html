@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Mawou Construction Inspection | Maryland</title>
+  <meta name="description" content="Mawou offers construction inspections, commercial inspections, residential inspections, project management, and government-qualified inspection services in Maryland." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <style>
+    .service-detail {
+      background: var(--white);
+      border: 1px solid var(--light-gray);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 32px;
+      transition: box-shadow var(--transition);
+    }
+    .service-detail:hover { box-shadow: var(--shadow-lg); }
+    .service-detail__header {
+      display: flex;
+      gap: 24px;
+      align-items: flex-start;
+      padding: 36px;
+      border-bottom: 1px solid var(--light-gray);
+    }
+    .service-detail__icon {
+      width: 64px; height: 64px;
+      background: rgba(13,33,71,0.07);
+      border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.7rem;
+      flex-shrink: 0;
+    }
+    .service-detail__meta h3 { color: var(--navy); margin-bottom: 8px; font-size: 1.35rem; }
+    .service-detail__meta p { font-size: 0.95rem; }
+    .service-detail__body {
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+    .service-detail__list h4 { color: var(--navy); margin-bottom: 16px; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.06em; }
+    .service-detail__list ul { display: flex; flex-direction: column; gap: 10px; }
+    .service-detail__list ul li {
+      display: flex; gap: 10px; align-items: flex-start;
+      font-size: 0.9rem; color: var(--mid-gray);
+    }
+    .service-detail__list ul li::before {
+      content: '✓';
+      color: var(--gold-dark);
+      font-weight: 900;
+      font-size: 0.8rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .service-detail__ideal h4 { color: var(--navy); margin-bottom: 16px; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.06em; }
+    .ideal-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .ideal-tag {
+      background: rgba(13,33,71,0.06);
+      color: var(--navy);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 100px;
+    }
+    @media (max-width: 640px) {
+      .service-detail__body { grid-template-columns: 1fr; }
+      .service-detail__header { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <!-- <div class="navbar__logo-icon">M</div> -->
+        <img class="" src="images/logo.png" />
+        Mawou
+      </a>
+      <div class="navbar__nav" id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <a href="contact.html" class="btn btn--primary navbar__cta">Get a Quote</a>
+      <div class="navbar__hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ PAGE HERO ══ -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Services</div>
+      <span class="section-label section-label--light">What We Offer</span>
+      <h1>Our Services</h1>
+      <p>Technology-powered inspection and consulting services for every type of construction project — residential, commercial, and government.</p>
+    </div>
+  </section>
+
+  <!-- ══ SERVICES OVERVIEW ══ -->
+  <section class="section">
+    <div class="container">
+
+      <!-- Construction Inspections -->
+      <div class="service-detail">
+        <div class="service-detail__header">
+          <div class="service-detail__icon">🏗️</div>
+          <div class="service-detail__meta">
+            <h3>Construction Inspections</h3>
+            <p>Phase-by-phase inspection throughout the full construction lifecycle — from foundation through final completion. We catch deficiencies early, before they become costly problems.</p>
+          </div>
+        </div>
+        <div class="service-detail__body">
+          <div class="service-detail__list">
+            <h4>What's Included</h4>
+            <ul>
+              <li>Foundation and structural frame inspections</li>
+              <li>Vertical and horizontal construction assessments</li>
+              <li>MEP (Mechanical, Electrical, Plumbing) rough-in review</li>
+              <li>Code compliance verification at each phase</li>
+              <li>Digital photographic documentation</li>
+              <li>Detailed deficiency reports with priority ranking</li>
+              <li>Re-inspection and clearance documentation</li>
+            </ul>
+          </div>
+          <div class="service-detail__ideal">
+            <h4>Ideal For</h4>
+            <div class="ideal-tags">
+              <span class="ideal-tag">Property Developers</span>
+              <span class="ideal-tag">General Contractors</span>
+              <span class="ideal-tag">Lenders & Banks</span>
+              <span class="ideal-tag">Government Agencies</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Commercial Inspections -->
+      <div class="service-detail">
+        <div class="service-detail__header">
+          <div class="service-detail__icon">🏢</div>
+          <div class="service-detail__meta">
+            <h3>Commercial Inspections</h3>
+            <p>Comprehensive condition and compliance assessments for commercial properties. Whether you're buying, leasing, or managing a commercial asset, we give you the full picture.</p>
+          </div>
+        </div>
+        <div class="service-detail__body">
+          <div class="service-detail__list">
+            <h4>What's Included</h4>
+            <ul>
+              <li>Building envelope and roof condition assessment</li>
+              <li>Structural integrity evaluation</li>
+              <li>HVAC, electrical, and plumbing systems review</li>
+              <li>ADA and code compliance check</li>
+              <li>Life safety systems inspection</li>
+              <li>Environmental hazard screening (visual)</li>
+              <li>Executive summary + full technical report</li>
+            </ul>
+          </div>
+          <div class="service-detail__ideal">
+            <h4>Ideal For</h4>
+            <div class="ideal-tags">
+              <span class="ideal-tag">Commercial Buyers</span>
+              <span class="ideal-tag">Investors</span>
+              <span class="ideal-tag">Property Managers</span>
+              <span class="ideal-tag">Lenders</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Residential Inspections -->
+      <div class="service-detail">
+        <div class="service-detail__header">
+          <div class="service-detail__icon">🏠</div>
+          <div class="service-detail__meta">
+            <h3>Residential Inspections</h3>
+            <p>Thorough home inspections for buyers, sellers, and current homeowners. We examine every major system and component, delivering a clear, easy-to-understand digital report.</p>
+          </div>
+        </div>
+        <div class="service-detail__body">
+          <div class="service-detail__list">
+            <h4>What's Included</h4>
+            <ul>
+              <li>Roof, gutters, and exterior assessment</li>
+              <li>Foundation, basement, and crawl space review</li>
+              <li>Electrical panel and wiring evaluation</li>
+              <li>Plumbing and water heater inspection</li>
+              <li>HVAC system performance check</li>
+              <li>Interior rooms, walls, floors, and ceilings</li>
+              <li>Insulation and ventilation review</li>
+            </ul>
+          </div>
+          <div class="service-detail__ideal">
+            <h4>Ideal For</h4>
+            <div class="ideal-tags">
+              <span class="ideal-tag">Homebuyers</span>
+              <span class="ideal-tag">Home Sellers</span>
+              <span class="ideal-tag">Current Owners</span>
+              <span class="ideal-tag">Real Estate Agents</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project Management -->
+      <div class="service-detail">
+        <div class="service-detail__header">
+          <div class="service-detail__icon">📋</div>
+          <div class="service-detail__meta">
+            <h3>Construction Project Management</h3>
+            <p>Expert oversight from pre-construction planning through final delivery. We manage contractors, schedules, budgets, and quality so you can focus on your business.</p>
+          </div>
+        </div>
+        <div class="service-detail__body">
+          <div class="service-detail__list">
+            <h4>What's Included</h4>
+            <ul>
+              <li>Pre-construction planning and scope development</li>
+              <li>Contractor selection and bid management</li>
+              <li>Schedule monitoring and progress reporting</li>
+              <li>Budget tracking and cost control</li>
+              <li>Quality assurance inspections throughout build</li>
+              <li>Stakeholder communication management</li>
+              <li>Closeout documentation and punch-list resolution</li>
+            </ul>
+          </div>
+          <div class="service-detail__ideal">
+            <h4>Ideal For</h4>
+            <div class="ideal-tags">
+              <span class="ideal-tag">Owners & Developers</span>
+              <span class="ideal-tag">Nonprofits</span>
+              <span class="ideal-tag">Government Clients</span>
+              <span class="ideal-tag">First-Time Builders</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Government Projects -->
+      <div class="service-detail">
+        <div class="service-detail__header">
+          <div class="service-detail__icon">🏛️</div>
+          <div class="service-detail__meta">
+            <h3>Government & Public Sector Projects</h3>
+            <p>Mawou's DBE/MBE/SBE certification and SAM.GOV registration position us as a qualified partner for federal, state, and municipal construction projects and set-aside contracts.</p>
+          </div>
+        </div>
+        <div class="service-detail__body">
+          <div class="service-detail__list">
+            <h4>What's Included</h4>
+            <ul>
+              <li>Federal and state construction inspection contracts</li>
+              <li>DBE/MBE subcontracting opportunities</li>
+              <li>Public infrastructure inspection and assessment</li>
+              <li>Compliance reporting for government clients</li>
+              <li>Section 3 and MWBE partnership-ready firm</li>
+            </ul>
+          </div>
+          <div class="service-detail__ideal">
+            <h4>Eligible For</h4>
+            <div class="ideal-tags">
+              <span class="ideal-tag">Federal Contracts</span>
+              <span class="ideal-tag">State of Maryland</span>
+              <span class="ideal-tag">Municipal Projects</span>
+              <span class="ideal-tag">DBE Set-Asides</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Drone Assessments -->
+      <!-- <div class="service-detail">
+        <div class="service-detail__header">
+          <div class="service-detail__icon">🛸</div>
+          <div class="service-detail__meta">
+            <h3>Drone & Remote Assessments</h3>
+            <p>Aerial inspection technology for rooftops, facades, large structures, and areas that are unsafe or costly to access conventionally. Faster results, lower risk, same quality.</p>
+          </div>
+        </div>
+        <div class="service-detail__body">
+          <div class="service-detail__list">
+            <h4>What's Included</h4>
+            <ul>
+              <li>Aerial roof and facade condition surveys</li>
+              <li>High-resolution photographic documentation</li>
+              <li>Thermal imaging for moisture and energy loss</li>
+              <li>Site progress monitoring from above</li>
+              <li>Video report deliverable option</li>
+            </ul>
+          </div>
+          <div class="service-detail__ideal">
+            <h4>Ideal For</h4>
+            <div class="ideal-tags">
+              <span class="ideal-tag">Large Roof Areas</span>
+              <span class="ideal-tag">Tall Buildings</span>
+              <span class="ideal-tag">Site Monitoring</span>
+              <span class="ideal-tag">Infrastructure</span>
+            </div>
+          </div>
+        </div>
+      </div> -->
+
+    </div>
+  </section>
+
+  <!-- ══ CTA ══ -->
+  <section class="cta-banner">
+    <div class="container" style="position:relative;z-index:1;">
+      <span class="section-label section-label--light">Ready to Start?</span>
+      <h2>Not Sure Which Service You Need?</h2>
+      <p>Reach out and we'll scope the right inspection package for your project — no obligation, no pressure.</p>
+      <div class="cta-banner__actions">
+        <a href="contact.html" class="btn btn--primary btn--lg">Request a Free Quote</a>
+      </div>
+      <div class="cta-contact">
+        <div class="cta-contact-item">📞 <a href="tel:+14107560070">+1 (410) 756-0070</a></div>
+        <div class="cta-contact-item">✉️ <a href="mailto:contact@mawou.com">contact@mawou.com</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-logo">
+            <!-- <div class="footer__brand-logo-icon">M</div> -->
+            <img src="images/logo.png"/>
+            <span>Mawou</span>
+          </div>
+          <p>Your trusted partner for technology-driven construction inspection. Serving residential, commercial, and government clients across Maryland.</p>
+          <div class="footer__cert-badges">
+            <span class="footer__cert-badge">DBE #22-592</span>
+            <span class="footer__cert-badge">MBE Certified</span>
+            <span class="footer__cert-badge">SBE Certified</span>
+            <span class="footer__cert-badge">CAGE 9ZWL8</span>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <div class="footer__links">
+            <a href="services.html">Construction Inspections</a>
+            <a href="services.html">Commercial Inspections</a>
+            <a href="services.html">Residential Inspections</a>
+            <a href="services.html">Project Management</a>
+            <a href="services.html">Government Projects</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <div class="footer__links">
+            <a href="about.html">About Mawou</a>
+            <a href="about.html">Our Certifications</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="contact.html">Get a Quote</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <div class="footer__contact-item">📞 <a href="tel:+14107560070">+1 (410) 756-0070</a></div>
+          <div class="footer__contact-item">✉️ <a href="mailto:contact@mawou.com">contact@mawou.com</a></div>
+          <div class="footer__contact-item">📍 <span>Maryland, USA</span></div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 Mawou. All rights reserved. · <a href="privacy.html">Privacy Policy</a></p>
+        <p>Maryland DBE/MBE/SBE Cert #22-592 · SAM.GOV CAGE 9ZWL8</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
+    });
+    function toggleMenu() {
+      document.getElementById('navMenu').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

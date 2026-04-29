@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact & Get a Quote — Mawou Construction Inspection | Maryland</title>
+  <meta name="description" content="Contact Mawou for a free construction inspection quote. Call +1 (410) 756-0070 or email contact@mawou.com. Maryland DBE/MBE/SBE certified." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/png" href="images/logo.png" />
+  <style>
+    .faq-item {
+      border-bottom: 1px solid var(--light-gray);
+      padding: 24px 0;
+    }
+    .faq-item:last-child { border-bottom: none; }
+    .faq-question {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--navy);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .faq-question::after {
+      content: '+';
+      font-size: 1.4rem;
+      color: var(--gold-dark);
+      flex-shrink: 0;
+      transition: transform var(--transition);
+    }
+    .faq-item.open .faq-question::after { transform: rotate(45deg); }
+    .faq-answer {
+      font-size: 0.92rem;
+      color: var(--mid-gray);
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+    }
+    .faq-item.open .faq-answer {
+      max-height: 300px;
+      padding-top: 14px;
+    }
+    .success-message {
+      display: none;
+      background: rgba(22,163,74,0.1);
+      border: 1px solid rgba(22,163,74,0.3);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      color: #15803d;
+      font-size: 0.92rem;
+      font-weight: 500;
+      margin-top: 16px;
+      align-items: center;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <!-- <div class="navbar__logo-icon">M</div> -->
+        <img class="" src="images/logo.png" />
+        Mawou
+      </a>
+      <div class="navbar__nav" id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <a href="contact.html" class="btn btn--primary navbar__cta">Get a Quote</a>
+      <div class="navbar__hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══ PAGE HERO ══ -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">Home</a><span>/</span>Contact</div>
+      <span class="section-label section-label--light">Reach Out</span>
+      <h1>Get in Touch</h1>
+      <p>Ready to get started? Request a free quote or just ask us a question. We respond within one business day.</p>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT SECTION ══ -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <span class="section-label">Contact Details</span>
+          <h3>We'd Love to Hear From You</h3>
+          <p>Whether you need a quote, have questions about our services, or want to discuss a government contract — reach out and we'll get back to you promptly.</p>
+
+          <div class="contact-detail">
+            <div class="contact-detail__icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <span><a href="tel:+14107560070" style="color:var(--navy)">+1 (410) 756-0070</a></span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail__icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <span><a href="mailto:contact@mawou.com" style="color:var(--navy)">contact@mawou.com</a></span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail__icon">📍</div>
+            <div>
+              <strong>Location</strong>
+              <span>Maryland, USA</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail__icon">🕐</div>
+            <div>
+              <strong>Response Time</strong>
+              <span>Within 1 business day</span>
+            </div>
+          </div>
+
+          <div style="margin-top: 40px; padding: 24px; background: var(--off-white); border-radius: var(--radius-lg);">
+            <h4 style="color:var(--navy); margin-bottom: 14px; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.06em;">Government & Procurement</h4>
+            <p style="font-size: 0.88rem; margin-bottom: 12px;">For federal, state, and municipal procurement inquiries:</p>
+            <div style="display:flex; flex-direction:column; gap:8px;">
+              <div style="display:flex; justify-content:space-between; font-size:0.85rem; padding:8px 12px; background:var(--white); border-radius:6px; border:1px solid var(--light-gray);">
+                <span style="color:var(--mid-gray);">MD DBE/MBE/SBE Cert</span>
+                <strong style="color:var(--navy); font-family:monospace;">#22-592</strong>
+              </div>
+              <div style="display:flex; justify-content:space-between; font-size:0.85rem; padding:8px 12px; background:var(--white); border-radius:6px; border:1px solid var(--light-gray);">
+                <span style="color:var(--mid-gray);">SAM.GOV CAGE Code</span>
+                <strong style="color:var(--navy); font-family:monospace;">9ZWL8</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quote Form -->
+        <div class="form-card">
+          <div class="form-title">
+            <span class="section-label">Free Quote</span>
+            <h3>Request a Quote</h3>
+          </div>
+          <form id="quoteForm" action="https://formspree.io/f/mqenzawq" method="POST" onsubmit="handleSubmit(event)">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" placeholder="John" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Smith" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="john@company.com" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="company">Company / Organization</label>
+              <input type="text" id="company" name="company" placeholder="ABC Development LLC" />
+            </div>
+            <div class="form-group">
+              <label for="serviceType">Service Needed *</label>
+              <select id="serviceType" name="serviceType" required>
+                <option value="" disabled selected>Select a service...</option>
+                <option value="construction">Construction Inspection</option>
+                <option value="commercial">Commercial Inspection</option>
+                <option value="residential">Residential Inspection</option>
+                <option value="project-management">Project Management</option>
+                <option value="government">Government / Public Sector</option>
+                <!-- <option value="drone">Drone / Remote Assessment</option> -->
+                <option value="other">Other / Not Sure</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="clientType">I am a...</label>
+              <select id="clientType" name="clientType">
+                <option value="" disabled selected>Select your role...</option>
+                <option value="developer">Property Developer</option>
+                <option value="homebuyer">Homebuyer / Homeowner</option>
+                <option value="contractor">General Contractor</option>
+                <option value="commercial-owner">Commercial Property Owner</option>
+                <option value="government">Government Agency</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Project Details *</label>
+              <textarea id="message" name="message" placeholder="Briefly describe your project — location, size, timeline, and any specific concerns..." required></textarea>
+            </div>
+            <!-- Formspree honeypot spam filter -->
+            <input type="text" name="_gotcha" style="display:none" />
+            <button type="submit" class="btn btn--primary btn--lg form-submit" id="submitBtn">Send My Request →</button>
+            <div class="success-message" id="successMsg">
+              ✅ Thank you! We'll be in touch within one business day.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FAQ ══ -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="text-center">
+        <span class="section-label">FAQ</span>
+        <h2 class="section-title">Common Questions</h2>
+        <p class="section-sub">Quick answers to the questions we hear most often.</p>
+      </div>
+      <div style="max-width: 760px; margin: 0 auto;">
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">How quickly can Mawou schedule an inspection?</div>
+          <div class="faq-answer">We typically schedule inspections within a few business days of your request. For urgent or time-sensitive projects, contact us directly at +1 (410) 756-0070 and we'll do our best to accommodate your timeline.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">What areas does Mawou serve?</div>
+          <div class="faq-answer">Mawou is based in Maryland and primarily serves clients throughout the state. We are also able to serve clients in neighboring states on a case-by-case basis — please reach out to discuss your project location.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">What format are inspection reports delivered in?</div>
+          <div class="faq-answer">We deliver digital inspection reports that include written findings, photographs, and a prioritized list of deficiencies or items of concern. Reports are easy to share with contractors, lenders, or project stakeholders.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">Can Mawou bid on government contracts?</div>
+          <div class="faq-answer">Yes. Mawou is registered on SAM.GOV (CAGE Code 9ZWL8) and holds Maryland DBE/MBE/SBE Certification #22-592. This qualifies us to bid on and perform federal, state, and municipal contracts, including those with set-aside or diversity participation requirements.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">How does Mawou keep costs lower than competitors?</div>
+          <div class="faq-answer">By leveraging technology — digital workflows, and efficient reporting tools — we dramatically reduce the overhead costs that traditional inspection firms carry. Those savings are passed directly to our clients without any compromise in quality or thoroughness.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question" onclick="toggleFaq(this)">Do you offer re-inspections after repairs?</div>
+          <div class="faq-answer">Yes. We offer re-inspections to verify that deficiencies identified in our original report have been properly addressed. Re-inspection fees are separate from the initial inspection and will be quoted based on the scope of review needed.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-logo">
+            <!-- <div class="footer__brand-logo-icon">M</div> -->
+            <img src="images/logo.png"/>
+            <span>Mawou</span>
+          </div>
+          <p>Your trusted partner for technology-driven construction inspection. Serving residential, commercial, and government clients across Maryland.</p>
+          <div class="footer__cert-badges">
+            <span class="footer__cert-badge">DBE #22-592</span>
+            <span class="footer__cert-badge">MBE Certified</span>
+            <span class="footer__cert-badge">SBE Certified</span>
+            <span class="footer__cert-badge">CAGE 9ZWL8</span>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Services</h4>
+          <div class="footer__links">
+            <a href="services.html">Construction Inspections</a>
+            <a href="services.html">Commercial Inspections</a>
+            <a href="services.html">Residential Inspections</a>
+            <a href="services.html">Project Management</a>
+            <a href="services.html">Government Projects</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Company</h4>
+          <div class="footer__links">
+            <a href="about.html">About Mawou</a>
+            <a href="about.html">Our Certifications</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="contact.html">Get a Quote</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <div class="footer__contact-item">📞 <a href="tel:+14107560070">+1 (410) 756-0070</a></div>
+          <div class="footer__contact-item">✉️ <a href="mailto:contact@mawou.com">contact@mawou.com</a></div>
+          <div class="footer__contact-item">📍 <span>Maryland, USA</span></div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 Mawou. All rights reserved. · <a href="privacy.html">Privacy Policy</a></p>
+        <p>Maryland DBE/MBE/SBE Cert #22-592 · SAM.GOV CAGE 9ZWL8</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 20);
+    });
+    function toggleMenu() {
+      document.getElementById('navMenu').classList.toggle('open');
+    }
+    function toggleFaq(el) {
+      el.parentElement.classList.toggle('open');
+    }
+    async function handleSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      const btn  = document.getElementById('submitBtn');
+      btn.textContent = 'Sending…';
+      btn.disabled = true;
+
+      try {
+        const res = await fetch('https://formspree.io/f/mqenzawq', {
+          method: 'POST',
+          headers: { 'Accept': 'application/json' },
+          body: new FormData(form)
+        });
+        if (res.ok) {
+          document.getElementById('successMsg').style.display = 'flex';
+          btn.style.display = 'none';
+          form.reset();
+        } else {
+          const data = await res.json();
+          const msg  = data.errors ? data.errors.map(e => e.message).join(', ') : 'Something went wrong. Please try again or email us directly.';
+          btn.textContent = 'Send My Request →';
+          btn.disabled = false;
+          alert(msg);
+        }
+      } catch (err) {
+        btn.textContent = 'Send My Request →';
+        btn.disabled = false;
+        alert('Network error. Please try again or email contact@mawou.com directly.');
+      }
+    }
+  </script>
+</body>
+</html>
